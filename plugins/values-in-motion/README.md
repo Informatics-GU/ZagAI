@@ -1,6 +1,6 @@
 # Values in Motion
 
-A values reflection on your conversation with Claude. At the end of a conversation, ask **"Give me a values reflection."** Claude looks back over each exchange and names the VIA character strength (Peterson & Seligman) your message asked for and the one its reply showed, plus any clear emotion. A small script draws the result as two strips of colored squares, one per exchange, colored by virtue:
+A values reflection on your conversation with Claude. At the end of a conversation, ask **"Help me reflect on the values in this chat."** Claude looks back over each exchange and names the VIA character strength (Peterson & Seligman) your message asked for and the one its reply showed, plus any clear emotion. A small script draws the result as two strips of colored squares, one per exchange, colored by virtue:
 
 ```text
 🟩🟩🟩🟪🟧🟧🟩🟩🟥⬜🟧🟧🟪 ← you asked for
