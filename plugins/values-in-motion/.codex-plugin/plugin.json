@@ -1,0 +1,24 @@
+{
+  "name": "values-in-motion",
+  "version": "0.1.0",
+  "description": "A values reflection on your conversation: each exchange as two colored squares, the character strength your message asked for and the one the AI's reply showed, so you can see where the conversation drifted and reflect on it.",
+  "author": {
+    "name": "Christopher Lopes"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Values in Motion",
+    "shortDescription": "See the values in a chat",
+    "longDescription": "A values reflection on your conversation: each exchange as two colored squares, the character strength your message asked for and the one the AI's reply showed, so you can see where the conversation drifted and reflect on it.\n\nThis plugin was developed by Christopher Lopes as part of an educational technology initiative within the Institute for Informatics and Applied Technology at Gonzaga University.\n\nIt is shared publicly so that faculty, staff, students and others across different workspaces and institutions can use it.\n\nThe plugin is published and maintained by its developer. Its publication does not imply official university endorsement.",
+    "developerName": "Christopher Lopes",
+    "websiteURL": "https://zagai-practices.gonzaga-ai.dev",
+    "supportURL": "https://github.com/Informatics-GU/ZagAI/issues",
+    "privacyPolicyURL": "https://zagai-practices.gonzaga-ai.dev/privacy",
+    "termsOfServiceURL": "https://zagai-practices.gonzaga-ai.dev/terms",
+    "category": "Education & Research",
+    "capabilities": [],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

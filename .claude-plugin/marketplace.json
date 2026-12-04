@@ -5,7 +5,7 @@
   },
   "description": "A vetted collection of AI instructions, each one tested, for work with AI that serves the person.",
   "metadata": {
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "plugins": [
     {
@@ -27,6 +27,11 @@
       "name": "socratic-student",
       "source": "./plugins/socratic-student",
       "description": "Draws out what a student already knows, and does not hand over the work."
+    },
+    {
+      "name": "values-in-motion",
+      "source": "./plugins/values-in-motion",
+      "description": "A values reflection on your conversation: each exchange as two colored squares, the character strength your message asked for and the one the AI's reply showed, so you can see where the conversation drifted and reflect on it."
     }
   ]
 }

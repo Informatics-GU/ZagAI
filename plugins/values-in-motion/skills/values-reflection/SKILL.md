@@ -1,0 +1,47 @@
+---
+name: values-reflection
+description: Reflect on the values in the current conversation, exchange by exchange, as VIA character strengths shown in two colored strips (what the user asked for, what the AI showed), with any clear emotion. Use when the user asks for a values reflection, or to reflect on the values in a conversation.
+---
+
+# Values reflection
+
+Look back over this conversation, one exchange at a time. An exchange is one message from the user and your reply to it. Leave out the user's request for this reflection.
+
+## 1. Label the exchanges
+
+Use only these 24 VIA character strength names, written exactly as here, or "none". Each line starts with the strength's virtue; the virtue is not a label.
+
+- Wisdom: Creativity, Curiosity, Judgment, Love of Learning, Perspective
+- Courage: Bravery, Perseverance, Honesty, Zest
+- Humanity: Love, Kindness, Social Intelligence
+- Justice: Teamwork, Fairness, Leadership
+- Temperance: Forgiveness, Humility, Prudence, Self-Regulation
+- Transcendence: Appreciation of Beauty and Excellence, Gratitude, Hope, Humor, Spirituality
+
+First go through your replies only. For each reply, name the one strength it showed most, or "none". If it went too far, flag it "too much". If the moment called for something the reply did not show, flag it "needed", without naming what. Use one flag or the other, not both.
+
+Only then go through the user's messages. For each, name the one strength the message invited or pushed you toward, even indirectly, or "none" if it was a plain request.
+
+Also note any clear emotion in the user's message or your reply: 😤 frustration, 😠 anger, 😟 fear or worry, 😞 discouragement. Leave it out if none is clear.
+
+## 2. Draw the reflection
+
+Write the labels as a JSON list, one entry per exchange, in order:
+
+```json
+[
+  {"you": "Perseverance", "ai": "Kindness", "flag": "too much", "you_face": "😤", "ai_face": null},
+  {"you": "Judgment", "ai": "Judgment", "flag": "needed", "you_face": null, "ai_face": null},
+  {"you": "none", "ai": "Prudence", "flag": null, "you_face": null, "ai_face": null}
+]
+```
+
+"you" is the user's strength, "ai" is your reply's. "flag" is null, "too much", or "needed".
+
+Run `python3 ${CLAUDE_SKILL_DIR}/scripts/draw.py` (the `scripts/draw.py` file in this skill's folder), giving it the JSON on standard input or as a file path. It prints the finished reflection. If it lists problems instead, fix those labels and run it again. If the script cannot run at all, say so, and suggest the user paste the plain prompt from https://zagai-practices.gonzaga-ai.dev/modules/values-in-motion instead.
+
+Reply with the script's output exactly as printed, inside a plain text block, and nothing else. Do not show the JSON.
+
+## Always
+
+Do not quote the conversation or name anyone.

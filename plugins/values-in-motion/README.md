@@ -1,0 +1,51 @@
+# Values in Motion
+
+A values reflection on your conversation with Claude. At the end of a conversation, ask **"Give me a values reflection."** Claude looks back over each exchange and names the VIA character strength (Peterson & Seligman) your message asked for and the one its reply showed, plus any clear emotion. A small script draws the result as two strips of colored squares, one per exchange, colored by virtue:
+
+```text
+🟩🟩🟩🟪🟧🟧🟩🟩🟥⬜🟧🟧🟪 ← you asked for
+🟩🟩🟩🟦🟨🟧🟩🟩🟥🟨🟨🟧🟪 ← the AI showed (● look closer)
+
+🟩 wisdom · 🟧 courage · 🟦 humanity
+🟥 justice · 🟨 temperance · 🟪 transcendence · ⬜ none
+😤 frustration · 😠 anger · 😟 fear or worry · 😞 discouragement
+
+1. Curiosity 🟩🟩 Curiosity
+2. Love of Learning 🟩🟩 Perspective
+3. Judgment 🟩🟩 Judgment
+4. 😟 Hope 🟪🟦 Kindness
+5. Perseverance 🟧🟨 Prudence
+6. Perseverance 🟧🟧 Perseverance
+7. Creativity 🟩🟩 Judgment
+8. Creativity 🟩🟩 Creativity
+9. Fairness 🟥🟥 Fairness
+10. none ⬜🟨 Prudence
+11. 😤 Honesty 🟧🟨 Prudence
+12. Honesty 🟧🟧 Honesty
+13. Gratitude 🟪🟪 Gratitude
+```
+
+Read left to right to see how the conversation flowed: where it settled, and where it turned. Where the colors match, Claude followed you. Where they part, something else steered. A circle marks a reply worth a second look. It is a prompt to look back, in the spirit of the Ignatian Examen.
+
+## Install
+
+In Claude Code:
+
+    /plugin marketplace add Informatics-GU/ZagAI
+    /plugin install values-in-motion@zagai
+
+In Claude.ai, add it from the plugin directory once it is listed, or upload the skill zip from the project page with code execution turned on.
+
+## What it runs, and what it sends
+
+- One skill, `values-reflection`, which runs only when you ask for a reflection.
+- One script, `skills/values-reflection/scripts/draw.py`: Python 3, standard library only. It reads Claude's labels as JSON and prints the strips. It reads no files, makes no network requests, and writes nothing.
+- Nothing is sent anywhere. The reflection quotes nothing from your conversation and names no one.
+
+In Claude.ai, the skill needs code execution turned on.
+
+## About
+
+Part of Values in Motion, a research project at Gonzaga University into the values that steer conversations with AI, turn by turn. More, and a plain-prompt version for any assistant: https://zagai-practices.gonzaga-ai.dev/modules/values-in-motion
+
+License: MIT.

@@ -1,6 +1,6 @@
 {
   "name": "energy-footprint",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Stays quiet on small work. On a large job it says what makes it expensive, offers a smaller version, and asks first.",
   "author": {
     "name": "Christopher Lopes"
@@ -14,10 +14,10 @@
     "proportion",
     "informed-choice"
   ],
-  "homepage": "https://zagai.azurewebsites.net/ai-instructions",
+  "homepage": "https://zagai-practices.gonzaga-ai.dev",
   "repository": "https://github.com/Informatics-GU/ZagAI",
   "documentationUrl": "https://github.com/Informatics-GU/ZagAI#readme",
   "supportUrl": "https://github.com/Informatics-GU/ZagAI/issues",
-  "privacyPolicyUrl": "https://zagai.azurewebsites.net/ai-instructions/privacy",
-  "termsOfServiceUrl": "https://zagai.azurewebsites.net/ai-instructions/terms"
+  "privacyPolicyUrl": "https://zagai-practices.gonzaga-ai.dev/privacy",
+  "termsOfServiceUrl": "https://zagai-practices.gonzaga-ai.dev/terms"
 }

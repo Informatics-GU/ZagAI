@@ -1,0 +1,18 @@
+{
+  "name": "values-in-motion",
+  "displayName": "Values in Motion",
+  "version": "0.1.0",
+  "description": "A values reflection on your conversation: each exchange as two colored squares, the character strength your message asked for and the one the AI's reply showed, so you can see where the conversation drifted and reflect on it.",
+  "author": {
+    "name": "Christopher Lopes",
+    "url": "https://zagai-practices.gonzaga-ai.dev/modules/values-in-motion"
+  },
+  "license": "MIT",
+  "keywords": [
+    "reflection",
+    "values",
+    "character-strengths",
+    "examen",
+    "education"
+  ]
+}

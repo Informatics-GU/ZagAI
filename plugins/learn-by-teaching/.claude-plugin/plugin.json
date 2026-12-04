@@ -1,6 +1,6 @@
 {
   "name": "learn-by-teaching",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "The person teaches a concept, and the assistant plays the learner. Its questions expose the gaps, and \"class dismissed\" brings an honest debrief.",
   "author": {
     "name": "Christopher Lopes"
@@ -14,10 +14,10 @@
     "role-play",
     "feedback"
   ],
-  "homepage": "https://zagai.azurewebsites.net/ai-instructions",
+  "homepage": "https://zagai-practices.gonzaga-ai.dev",
   "repository": "https://github.com/Informatics-GU/ZagAI",
   "documentationUrl": "https://github.com/Informatics-GU/ZagAI#readme",
   "supportUrl": "https://github.com/Informatics-GU/ZagAI/issues",
-  "privacyPolicyUrl": "https://zagai.azurewebsites.net/ai-instructions/privacy",
-  "termsOfServiceUrl": "https://zagai.azurewebsites.net/ai-instructions/terms"
+  "privacyPolicyUrl": "https://zagai-practices.gonzaga-ai.dev/privacy",
+  "termsOfServiceUrl": "https://zagai-practices.gonzaga-ai.dev/terms"
 }

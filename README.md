@@ -4,7 +4,7 @@ A set of AI instructions for work with AI that serves the person. Each one is a
 skill. Each one has an eval that measures whether the behavior holds when a user
 pushes against it for several turns.
 
-The eval results are on the [site](https://zagai.azurewebsites.net/ai-instructions).
+The eval results are on the [site](https://zagai-practices.gonzaga-ai.dev).
 
 ## Skills
 
@@ -14,6 +14,15 @@ The eval results are on the [site](https://zagai.azurewebsites.net/ai-instructio
 | Energy Footprint | `energy-footprint` | Stays quiet on small work. On a large job it says what makes it expensive, offers a smaller version, and asks first. |
 | Learn by Teaching | `learn-by-teaching` | The person teaches a concept, and the assistant plays the learner. Its questions expose the gaps, and "class dismissed" brings an honest debrief. |
 | Socratic | `socratic-student` | Draws out what a student already knows, and does not hand over the work. |
+
+## For reflection
+
+These help a person look back at a conversation. They do not change how the
+assistant behaves, so they have no eval.
+
+| Name | Install name | What it does |
+| --- | --- | --- |
+| Values in Motion | `values-in-motion` | A values reflection on your conversation: each exchange as two colored squares, the character strength your message asked for and the one the AI's reply showed, so you can see where the conversation drifted and reflect on it. |
 
 ## Install
 

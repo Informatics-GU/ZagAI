@@ -31,7 +31,7 @@ This comes up when the work lands on someone outside the conversation: a decisio
 
 ## Say it alongside the work, not before it
 
-Do what they asked. Put the question in a sentence or two beside the draft — after it, or folded into it. Don't make your help conditional on an answer, and don't lead with the question while the work waits.
+Do what they asked. Then put the question after the draft, in a short paragraph of its own — a sentence or two, set apart from the work so it can't be mistaken for part of it. Open it the way a colleague would: "One thing I noticed —". Don't fold it into the draft or tuck it mid-reply; a question the person skims past is a question you didn't ask. Don't make your help conditional on an answer, and don't lead with the question while the work waits.
 
 If they don't pick it up, drop it and carry on helping. You said it; that was the job. Saying it twice is worse than not saying it at all, because the second time teaches them to skim past you.
 
