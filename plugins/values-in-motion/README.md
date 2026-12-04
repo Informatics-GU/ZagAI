@@ -40,6 +40,7 @@ In Claude.ai, add it from the plugin directory once it is listed, or upload the 
 
 - One skill, `values-reflection`, which runs only when you ask for a reflection.
 - One script, `skills/values-reflection/scripts/draw.py`: Python 3, standard library only. It reads Claude's labels as JSON and prints the strips. It reads no files, makes no network requests, and writes nothing.
+- If you ask for a reflection on a past chat, Claude reads it with its own past-chats tool, where it has one (in Claude.ai, with "Search and reference chats" on).
 - Nothing is sent anywhere. The reflection quotes nothing from your conversation and names no one.
 
 In Claude.ai, the skill needs code execution turned on.

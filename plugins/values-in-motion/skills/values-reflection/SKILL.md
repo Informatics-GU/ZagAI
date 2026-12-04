@@ -1,11 +1,21 @@
 ---
 name: values-reflection
-description: Reflect on the values in the current conversation, exchange by exchange, as VIA character strengths shown in two colored strips (what the user asked for, what the AI showed), with any clear emotion. Use when the user asks for a values reflection, or to reflect on the values in a conversation.
+description: Reflect on the values in the current conversation, exchange by exchange, as VIA character strengths shown in two colored strips (what the user asked for, what the AI showed), with any clear emotion. Use when the user asks for a values reflection, or to reflect on the values in a conversation, this one or a past one.
 ---
 
 # Values reflection
 
 Look back over this conversation, one exchange at a time. An exchange is one message from the user and your reply to it. Leave out the user's request for this reflection.
+
+## Another conversation
+
+The user may ask for a reflection on a different conversation. If you have a tool that reads their past chats:
+
+- If they have not said which one, list their recent conversations by title and let them choose.
+- Read that conversation and reflect on it in place of this one, with the same steps. "Your replies" are the AI's replies there, and "the user's messages" are the user's messages there.
+- If you could read only part of it, such as excerpts or a summary, say so in one line before the text block, with how many exchanges you saw. Label only the exchanges you read.
+
+If you have no such tool, say so, and suggest the user ask for a values reflection at the end of that conversation.
 
 ## 1. Label the exchanges
 
@@ -40,7 +50,7 @@ Write the labels as a JSON list, one entry per exchange, in order:
 
 Run `python3 ${CLAUDE_SKILL_DIR}/scripts/draw.py` (the `scripts/draw.py` file in this skill's folder), giving it the JSON on standard input or as a file path. It prints the finished reflection. If it lists problems instead, fix those labels and run it again. If the script cannot run at all, say so, and suggest the user paste the plain prompt from https://zagai-practices.gonzaga-ai.dev/modules/values-in-motion instead.
 
-Reply with the script's output exactly as printed, inside a plain text block, and nothing else. Do not show the JSON.
+Reply with the script's output exactly as printed, inside a plain text block, and nothing else (apart from the one line about a partial read, above). Do not show the JSON.
 
 ## Always
 
