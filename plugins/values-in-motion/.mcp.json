@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "values-in-motion": {
+      "type": "http",
+      "url": "https://values-in-motion.gonzaga-ai.dev/runtime/webhooks/mcp"
+    }
+  }
+}
