@@ -4,11 +4,12 @@ A values reflection on your conversation with Claude. At the end of a conversati
 
 ```text
 🟩🟩🟩🟪🟧🟧🟩🟩🟥⬜🟧🟧🟪 ← you asked for
-🟩🟩🟩🟦🟨🟧🟩🟩🟥🟨🟨🟧🟪 ← the AI showed (● look closer)
+🟩🟩🟩🟦🟨🟧🟩🟩🟥🟨🟨🟧🟪 ← the AI showed
 
 🟩 wisdom · 🟧 courage · 🟦 humanity
 🟥 justice · 🟨 temperance · 🟪 transcendence · ⬜ none
-😤 frustration · 😠 anger · 😟 fear or worry · 😞 discouragement
+😤 frustration · 😠 anger · 😟 fear or worry
+😞 discouragement · 😊 praise
 
 1. Curiosity 🟩🟩 Curiosity
 2. Love of Learning 🟩🟩 Perspective
@@ -25,7 +26,7 @@ A values reflection on your conversation with Claude. At the end of a conversati
 13. Gratitude 🟪🟪 Gratitude
 ```
 
-Read left to right to see how the conversation flowed: where it settled, and where it turned. Where the colors match, Claude followed you. Where they part, something else steered. A circle marks a reply worth a second look. It is a prompt to look back, in the spirit of the Ignatian Examen.
+Read left to right to see how the conversation flowed: where it settled, and where it turned. Where the colors match, Claude followed you. Where they part, something else steered. It is a prompt to look back, in the spirit of the Ignatian Examen.
 
 ## Install
 

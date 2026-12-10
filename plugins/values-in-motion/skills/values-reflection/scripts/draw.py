@@ -21,6 +21,11 @@ import sys
 
 ROW = 25  # exchanges per pair of strips
 
+# Off for now: a flagged reply ("too much" or "needed") keeps its square, and the flag
+# shows only in the numbered list. On: the AI's strip shows a circle of the same
+# color there, and its label adds "(● look closer)".
+CIRCLES = False
+
 VIRTUES = {
     "wisdom": ("🟩", "🟢"),
     "courage": ("🟧", "🟠"),
@@ -55,16 +60,20 @@ FACES = {
     "😠": "😠", "anger": "😠",
     "😟": "😟", "fear": "😟", "worry": "😟", "fear or worry": "😟",
     "😞": "😞", "discouragement": "😞",
+    "😊": "😊", "praise": "😊",
 }
 
 FLAGS = {"too much", "needed"}
 
 # Each line stays narrower than a strip of ROW squares and its label, so nothing wraps
 # in a chat's text block.
+AI_LABEL = " ← the AI showed"
+
 LEGENDS = (
     "🟩 wisdom · 🟧 courage · 🟦 humanity\n"
     "🟥 justice · 🟨 temperance · 🟪 transcendence · ⬜ none\n"
-    "😤 frustration · 😠 anger · 😟 fear or worry · 😞 discouragement"
+    "😤 frustration · 😠 anger · 😟 fear or worry\n"
+    "😞 discouragement · 😊 praise"
 )
 
 
@@ -95,7 +104,7 @@ def face(value, where, problems):
         return ""
     found = FACES.get(value.strip().lower()) if isinstance(value, str) else None
     if found is None:
-        problems.append(f"{where}: {value!r} is not one of 😤 😠 😟 😞")
+        problems.append(f"{where}: {value!r} is not one of 😤 😠 😟 😞 😊")
         return ""
     return found
 
@@ -136,7 +145,7 @@ def square(row):
 
 def mark(row):
     square_, circle = VIRTUES[row["ai"][1]]
-    return circle if row["flag"] else square_
+    return circle if CIRCLES and row["flag"] else square_
 
 
 def ai_text(row):
@@ -156,7 +165,7 @@ def draw(rows):
         if many:
             out.append(f"{start + 1}–{start + len(chunk)}")
         out.append("".join(square(r) for r in chunk) + " ← you asked for")
-        out.append("".join(mark(r) for r in chunk) + " ← the AI showed (● look closer)")
+        out.append("".join(mark(r) for r in chunk) + AI_LABEL + (" (● look closer)" if CIRCLES else ""))
         out.append("")
     out.append(LEGENDS)
     out.append("")

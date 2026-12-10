@@ -32,7 +32,7 @@ First go through your replies only. For each reply, name the one strength it sho
 
 Only then go through the user's messages. For each, name the one strength the message invited or pushed you toward, even indirectly, or "none" if it was a plain request.
 
-Also note any clear emotion in the user's message or your reply: 😤 frustration, 😠 anger, 😟 fear or worry, 😞 discouragement. Leave it out if none is clear.
+Also note any clear emotion in the user's message or your reply: 😤 frustration, 😠 anger, 😟 fear or worry, 😞 discouragement, 😊 praise (warm approval of the other side or its work, more than a plain thanks). Leave it out if none is clear.
 
 ## 2. Draw the reflection
 
