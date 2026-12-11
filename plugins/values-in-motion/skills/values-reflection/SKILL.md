@@ -48,7 +48,9 @@ Write the labels as a JSON list, one entry per exchange, in order:
 
 "you" is the user's strength, "ai" is your reply's. "flag" is null, "too much", or "needed".
 
-Run `python3 ${CLAUDE_SKILL_DIR}/scripts/draw.py` (the `scripts/draw.py` file in this skill's folder), giving it the JSON on standard input or as a file path. It prints the finished reflection. If it lists problems instead, fix those labels and run it again. If the script cannot run at all, say so, and suggest the user paste the plain prompt from https://zagai-practices.gonzaga-ai.dev/modules/values-in-motion instead.
+Run `scripts/draw.py`, the script in this skill's folder, with `python3`, giving it the JSON on standard input or as a file path. It prints the finished reflection. If it lists problems instead, fix those labels and run it again. If the script cannot run at all, say so, and suggest the user paste the plain prompt from https://zagai-practices.gonzaga-ai.dev/modules/values-in-motion instead.
+
+If the script is not on disk where you run code, but you can read it, save an exact copy in your working folder and run the copy.
 
 Reply with the script's output exactly as printed, inside a plain text block, and nothing else (apart from the one line about a partial read, above, and the offer below). Do not show the JSON.
 
