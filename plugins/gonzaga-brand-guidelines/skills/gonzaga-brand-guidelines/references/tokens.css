@@ -1,0 +1,210 @@
+/* ==========================================================================
+   Gonzaga University — Brand Design Tokens
+   Generated from official brand guidelines and gonzaga.edu implementation.
+   Drop this file into any project to access the Gonzaga University brand variables.
+   ========================================================================== */
+
+:root {
+  /* ===========================
+     PRIMARY COLORS
+     =========================== */
+
+  /* GU Blue — Primary brand color */
+  --gu-color-blue: #06274f;
+  --gu-color-blue-tint-30: #b4beca;
+  --gu-color-blue-tint-50: #8293a7;
+  --gu-color-blue-tint-70: #506783;
+
+  /* Spokane River Blue */
+  --gu-color-river-blue: #5e8ab4;
+  --gu-color-river-blue-tint-30: #cedbe8;
+  --gu-color-river-blue-tint-50: #aec4d9;
+  --gu-color-river-blue-tint-70: #8eadca;
+
+  /* Basalt */
+  --gu-color-basalt: #434854;
+  --gu-color-basalt-tint-30: #c6c8cb;
+  --gu-color-basalt-tint-50: #a1a3a9;
+  --gu-color-basalt-tint-70: #7b7e87;
+
+  /* ===========================
+     SECONDARY COLORS
+     =========================== */
+
+  /* Wheat */
+  --gu-color-wheat: #decb99;
+  --gu-color-wheat-tint-30: #f5efe0;
+  --gu-color-wheat-tint-50: #eee5cc;
+  --gu-color-wheat-tint-70: #e7dab7;
+
+  /* Ponderosa Pine */
+  --gu-color-pine: #928a41;
+  --gu-color-pine-tint-30: #dedbc6;
+  --gu-color-pine-tint-50: #c8c4a0;
+  --gu-color-pine-tint-70: #b2ad7a;
+
+  /* Sunflower */
+  --gu-color-sunflower: #f1a12c;
+  --gu-color-sunflower-tint-30: #fae2bf;
+  --gu-color-sunflower-tint-50: #f8d095;
+  --gu-color-sunflower-tint-70: #f5bd6b;
+
+  /* Trout */
+  --gu-color-trout: #5e788d;
+  --gu-color-trout-tint-30: #ced6dc;
+  --gu-color-trout-tint-50: #aebbc6;
+  --gu-color-trout-tint-70: #8ea0af;
+
+  /* Salmon */
+  --gu-color-salmon: #cb4147;
+  --gu-color-salmon-tint-30: #efc6c7;
+  --gu-color-salmon-tint-50: #e5a0a3;
+  --gu-color-salmon-tint-70: #da7a7e;
+
+  /* Lilac */
+  --gu-color-lilac: #90779a;
+  --gu-color-lilac-tint-30: #ddd6e0;
+  --gu-color-lilac-tint-50: #c7bbcc;
+  --gu-color-lilac-tint-70: #b19fb8;
+
+  /* ===========================
+     NEUTRAL / SURFACE COLORS
+     =========================== */
+  --gu-color-white: #ffffff;
+  --gu-color-black: #231f20;
+  --gu-color-light-gray: #f3f3f3;
+  --gu-color-light-gray-alt: #f5f5f5;
+  --gu-color-warm-beige: #e4e1dc;
+
+  /* Official logotype artwork blue (logo files only) */
+  --gu-color-logo-blue: #003057;
+
+  /* ===========================
+     SEMANTIC ALIASES
+     =========================== */
+
+  /* Text */
+  --gu-color-text-primary: var(--gu-color-blue);
+  --gu-color-text-secondary: var(--gu-color-black);
+  --gu-color-text-muted: var(--gu-color-black);
+  --gu-color-text-on-dark: var(--gu-color-white);
+
+  /* Links */
+  --gu-color-link: var(--gu-color-trout);
+  --gu-color-link-visited: var(--gu-color-trout);
+
+  /* Backgrounds */
+  --gu-color-bg-page: var(--gu-color-white);
+  --gu-color-bg-dark: var(--gu-color-blue);
+  --gu-color-bg-light: var(--gu-color-light-gray);
+  --gu-color-bg-surface: var(--gu-color-white);
+
+  /* Accents */
+  --gu-color-accent-primary: var(--gu-color-wheat);
+  --gu-color-accent-secondary: var(--gu-color-sunflower);
+  --gu-color-accent-tertiary: var(--gu-color-salmon);
+
+  /* Buttons */
+  --gu-color-btn-primary-bg: var(--gu-color-blue);
+  --gu-color-btn-primary-text: var(--gu-color-white);
+  --gu-color-btn-secondary-bg: var(--gu-color-sunflower);
+  --gu-color-btn-secondary-text: var(--gu-color-blue);
+
+  /* Footer */
+  --gu-color-footer-bg: var(--gu-color-blue);
+  --gu-color-footer-text: var(--gu-color-white);
+
+  /* ===========================
+     TYPOGRAPHY
+     =========================== */
+
+  /* Font Families */
+  --gu-font-sans: "proxima-nova", "Figtree", Arial, Helvetica, sans-serif;
+  --gu-font-serif: "proxima-sera", "Frank Ruhl Libre", Georgia, serif;
+  --gu-font-figures: "glodok", "Figtree", Arial, sans-serif;
+  /* Deprecated alias for --gu-font-figures. Glodok is for numerals only. */
+  --gu-font-display: var(--gu-font-figures);
+
+  /* Font Sizes */
+  --gu-font-size-hero: 80px;
+  --gu-font-size-hero-mobile: 50px;
+  --gu-font-size-section: 55px;
+  --gu-font-size-section-mobile: 36px;
+  --gu-font-size-h1: 36px;
+  --gu-font-size-h1-mobile: 30px;
+  --gu-font-size-h2: 30px;
+  --gu-font-size-h2-mobile: 24px;
+  --gu-font-size-h3: 24px;
+  --gu-font-size-h3-mobile: 21px;
+  --gu-font-size-h4: 18px;
+  --gu-font-size-body: 18px;
+  --gu-font-size-lead: 21px;
+  --gu-font-size-small: 14px;
+  --gu-font-size-caption: 13px;
+  --gu-font-size-breadcrumb: 17px;
+
+  /* Line Heights */
+  --gu-line-height-tight: 1.1;
+  --gu-line-height-heading: 1.2;
+  --gu-line-height-subheading: 1.3;
+  --gu-line-height-lead: 1.4;
+  --gu-line-height-body: 1.6;
+
+  /* Font Weights */
+  --gu-font-weight-light: 300;
+  --gu-font-weight-regular: 400;
+  --gu-font-weight-medium: 500;
+  --gu-font-weight-semibold: 600;
+  --gu-font-weight-bold: 700;
+  --gu-font-weight-extrabold: 800;
+  --gu-font-weight-black: 900;
+
+  /* Letter spacing */
+  --gu-tracking-button: 0.04em;
+
+  /* ===========================
+     SPACING
+     =========================== */
+  --gu-space-xs: 4px;
+  --gu-space-sm: 8px;
+  --gu-space-md: 16px;
+  --gu-space-lg: 24px;
+  --gu-space-xl: 32px;
+  --gu-space-2xl: 48px;
+  --gu-space-3xl: 64px;
+  --gu-space-4xl: 96px;
+
+  /* ===========================
+     LAYOUT
+     =========================== */
+  --gu-container-max-width: 1170px;
+  --gu-breakpoint-tablet: 768px;
+  --gu-breakpoint-desktop: 992px;
+  --gu-breakpoint-wide: 1200px;
+
+  /* ===========================
+     COMPONENTS
+     =========================== */
+
+  /* Shadows (navy-tinted; elevated cards only) */
+  --gu-shadow-sm: 0 1px 2px rgba(6, 39, 79, 0.08);
+  --gu-shadow-md: 0 2px 8px rgba(6, 39, 79, 0.1);
+  --gu-shadow-lg: 0 8px 24px rgba(6, 39, 79, 0.12);
+
+  /* Border Radius */
+  --gu-border-radius: 8px;
+
+  /* Header */
+  --gu-header-height: 95px;
+  --gu-header-nav-height: 53px;
+  --gu-header-height-mobile: 60px;
+
+  /* Footer */
+  --gu-footer-padding-top: 60px;
+
+  /* Buttons */
+  --gu-btn-padding: 10px 15px;
+  --gu-btn-font-size: 14px;
+  --gu-btn-font-weight: 700;
+  --gu-btn-border-radius: 8px;
+}

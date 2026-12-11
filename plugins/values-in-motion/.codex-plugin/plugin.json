@@ -7,6 +7,7 @@
   },
   "license": "MIT",
   "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Values in Motion",
     "shortDescription": "See the values in a chat",

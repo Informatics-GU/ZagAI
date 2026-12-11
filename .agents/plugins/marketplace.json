@@ -53,10 +53,34 @@
       "category": "Education & Research"
     },
     {
+      "name": "gonzaga-brand-guidelines",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gonzaga-brand-guidelines"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    },
+    {
       "name": "values-in-motion",
       "source": {
         "source": "local",
         "path": "./plugins/values-in-motion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    },
+    {
+      "name": "webpage-checkup",
+      "source": {
+        "source": "local",
+        "path": "./plugins/webpage-checkup"
       },
       "policy": {
         "installation": "AVAILABLE",

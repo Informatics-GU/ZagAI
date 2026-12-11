@@ -1,0 +1,12 @@
+{
+  "name": "gonzaga-brand-guidelines",
+  "displayName": "Gonzaga University Brand Guidelines",
+  "version": "0.2.0",
+  "description": "Applies Gonzaga University's brand colors, typography, and component styles to an existing web page, dashboard, or email template. It restyles what is there and does not change the content. On request, it can also add department-style sections.",
+  "author": {
+    "name": "Christopher Lopes",
+    "url": "https://zagai-practices.gonzaga-ai.dev/modules/gonzaga-brand-guidelines"
+  },
+  "license": "MIT",
+  "keywords": ["brand", "design-system", "css", "web", "gonzaga"]
+}

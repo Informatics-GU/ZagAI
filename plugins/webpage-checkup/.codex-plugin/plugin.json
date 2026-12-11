@@ -1,0 +1,24 @@
+{
+  "name": "webpage-checkup",
+  "version": "0.1.0",
+  "description": "Checks a website or dashboard before you publish or share it: security, data exposure, privacy, and accessibility. It explains each problem in plain words, and offers to fix it.",
+  "author": {
+    "name": "Christopher Lopes"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Webpage Checkup",
+    "shortDescription": "Check a web page before you share it",
+    "longDescription": "Checks a website or dashboard before you publish or share it: security, data exposure, privacy, and accessibility. It explains each problem in plain words, and offers to fix it.\n\nThis plugin was developed by Christopher Lopes as part of an educational technology initiative within the Institute for Informatics and Applied Technology at Gonzaga University.\n\nIt is shared publicly so that faculty, staff, students and others across different workspaces and institutions can use it.\n\nThe plugin is published and maintained by its developer. Its publication does not imply official university endorsement.",
+    "developerName": "Christopher Lopes",
+    "websiteURL": "https://zagai-practices.gonzaga-ai.dev",
+    "supportURL": "https://github.com/Informatics-GU/ZagAI/issues",
+    "privacyPolicyURL": "https://zagai-practices.gonzaga-ai.dev/privacy",
+    "termsOfServiceURL": "https://zagai-practices.gonzaga-ai.dev/terms",
+    "category": "Education & Research",
+    "capabilities": [],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

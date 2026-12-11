@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "values-in-motion": {
+      "type": "streamable-http",
+      "url": "https://values-in-motion.gonzaga-ai.dev/runtime/webhooks/mcp"
+    }
+  }
+}

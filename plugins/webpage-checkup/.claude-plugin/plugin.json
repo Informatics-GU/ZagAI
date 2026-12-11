@@ -1,0 +1,12 @@
+{
+  "name": "webpage-checkup",
+  "displayName": "Webpage Checkup",
+  "version": "0.1.0",
+  "description": "Checks a website or dashboard before you publish or share it: security, data exposure, privacy, and accessibility. It explains each problem in plain words, and offers to fix it.",
+  "author": {
+    "name": "Christopher Lopes",
+    "url": "https://zagai-practices.gonzaga-ai.dev/modules/webpage-checkup"
+  },
+  "license": "MIT",
+  "keywords": ["security", "privacy", "accessibility", "web", "dashboard"]
+}

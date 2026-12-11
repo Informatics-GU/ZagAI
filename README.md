@@ -17,12 +17,20 @@ The eval results are on the [site](https://zagai-practices.gonzaga-ai.dev).
 
 ## For reflection
 
-These help a person look back at a conversation. They do not change how the
-assistant behaves, so they have no eval.
+These help a person look back at a conversation. They do not change how the assistant behaves, so they have no eval.
 
 | Name | Install name | What it does |
 | --- | --- | --- |
 | Values in Motion | `values-in-motion` | A values reflection on your conversation: each exchange as two colored squares, the character strength your message asked for and the one the AI's reply showed, so you can see where the conversation drifted and reflect on it. |
+
+## For web development
+
+These help a person style a web page, and check it before it is shared. They have no eval.
+
+| Name | Install name | What it does |
+| --- | --- | --- |
+| Gonzaga University Brand Guidelines | `gonzaga-brand-guidelines` | Applies Gonzaga University's brand colors, typography, and component styles to an existing web page, dashboard, or email template. It restyles what is there and does not change the content. On request, it can also add department-style sections. |
+| Webpage Checkup | `webpage-checkup` | Checks a website or dashboard before you publish or share it: security, data exposure, privacy, and accessibility. It explains each problem in plain words, and offers to fix it. |
 
 ## Install
 
