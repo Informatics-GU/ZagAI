@@ -22,13 +22,11 @@ This skill is **framework-agnostic**. The guidelines apply equally to vanilla HT
 
 It follows the Gonzaga University Brand Guidelines (v1.2, March 2024) as applied on the gonzaga.edu department pages. Where the web implementation intentionally differs from the printed guide, the differences are listed under [Departures from the Guide](#departures-from-the-guide). If the guide and this skill disagree anywhere else, the guide wins.
 
-**Keywords**: branding, corporate identity, visual identity, web styling, Gonzaga brand, HTML templates, CSS variables, design tokens, color palette, typography
-
 **Reference Artifacts:**
 
 - `references/tokens.css` — CSS custom properties for all brand values
 - `references/tailwind.config.js` — Tailwind CSS theme extension
-- `references/images/` — Official logotype artwork (white, blue, black SVG)
+- `references/images/` — Official logotype artwork (white, blue, black SVG). See [Logotype Files](#logotype-files).
 - `references/department-site.md` — Department-site sections and how to build them. Read it only under rule 4.
 
 ---
@@ -95,39 +93,39 @@ The primary colors are GU Blue, Spokane River Blue, and White.
 
 | Name | Hex | Usage |
 |------|-----|-------|
-| Black | `#231f20` | Body copy (`--gu-color-black`) |
-| Light Gray | `#f3f3f3` | Section backgrounds |
-| Light Gray Alt | `#f5f5f5` | Alternate section backgrounds |
+| Black | `#262626` | Body copy (`--gu-color-black`) |
+| Light Gray | `#f4f4f4` | Section backgrounds |
 | Warm Beige | `#e4e1dc` | Unused on the web |
 | Logo Blue | `#003057` | The logo artwork's own ink. For the logo files only; never a UI color. |
 
-Light Gray and Light Gray Alt are web-only neutrals that aren't in the guide. Treat them like white.
+Black and Light Gray are the values gonzaga.edu uses. Light Gray is a web-only neutral that isn't in the guide. Treat it like white, except for links: Trout measures 4.2:1 on it, so a link there is GU Blue.
 
 ### Color Usage Guidance
 
 **Backgrounds:**
 
 - **Dark sections** (hero, stats, footer, the Visit/Apply/Give band): GU Blue `#06274f`
-- **Light sections**: White `#ffffff` or Light Gray `#f3f3f3` / `#f5f5f5`
+- **Light sections**: White `#ffffff` or Light Gray `#f4f4f4`
 - **Warm accent**: Wheat 50% tint `#eee5cc` is the department header's nav bar. Wheat 30% tint `#f5efe0` is an optional soft section ground.
 - **Header logo panel**: Spokane River Blue `#5e8ab4`, the one allowed logo enclosure.
 - **No gradients, patterns, or textures.** Grounds are flat.
 
 **Text:**
 
-- **On light backgrounds**: GU Blue for headings, labels, and nav; Black `#231f20` for body copy.
+- **On light backgrounds**: GU Blue for headings, labels, and nav; Black `#262626` for body copy.
 - **On GU Blue**: White only. Never Wheat, Warm Beige, or a secondary color.
 - Basalt and the secondary colors are fields and accents, not text colors on white.
 - Don't use Basalt 50% (`#a1a3a9`, 2.5:1 on white) for text.
 
 **Links:**
 
-- Body links are **Trout** `#5e788d` (4.6:1 on white), **underlined**. Hover darkens to GU Blue. Visited stays Trout.
+- Body links are **Trout** `#5e788d` (4.6:1 on white), **underlined**. Hover darkens to GU Blue. Visited links keep their color.
+- On Light Gray: GU Blue, underlined. Trout is 4.2:1 there.
 - On GU Blue: White.
 
 **Accents:**
 
-- Sunflower is the secondary button and the focus ring.
+- Sunflower is the secondary button, and the focus ring on GU Blue.
 - Salmon marks errors and badges.
 - Wheat is the header nav bar tint.
 - Don't use repeating "accent bars" or accent-color cycles on cards or sections.
@@ -179,32 +177,39 @@ For fully offline use, self-host the Figtree variable font and declare it with `
 |--------|------|---------------|
 | 300 | Light | Large decorative text |
 | 400 | Regular | Body text, paragraphs |
-| 500 | Medium | Subtle emphasis |
-| 600 | Semibold | H3, H4 |
-| 700 | Bold | H1, H2, nav, buttons, strong emphasis |
-| 800 | Extrabold | Stat numerals |
-| 900 | Black | Maximum-impact display text (rare) |
+| 500 | Medium | H4 |
+| 600 | Semibold | Subtle emphasis |
+| 700 | Bold | H2, H3, nav, buttons, strong emphasis |
+| 800 | Extrabold | Hero headline, department name, stat numerals |
+| 900 | Black | Section headings |
 
 ### Typography Scale
 
-| Element | Desktop | Mobile | Line Height | Weight | Font Stack |
-|---------|---------|--------|-------------|--------|------------|
-| Hero headline | 80px | 50px | 1.1 | 700 | Serif |
-| Section heading | 55px | 36px | 1.15 | 700 | Serif |
-| H1 | 36px | 30px | 1.2 | 700 | Serif |
-| H2 | 30px | 24px | 1.25 | 700 | Serif |
-| H3 | 24px | 21px | 1.3 | 600 | Serif |
-| H4 | 18px | 18px | 1.4 | 600 | Sans |
-| Lead text | 21px | 21px | 1.4 | 400 | Sans |
-| Body | 18px | 18px | 1.6 | 400 | Sans |
-| Department name (header) | 26px | 17px | 1.2 | 700 | Sans |
-| Nav / breadcrumb | 17px | 17px | 1.4 | 700 | Sans |
-| Small | 14px | 14px | 1.4 | 400 | Sans |
-| Caption | 13px | 13px | 1.4 | 400 | Sans |
-| Button | 14px | 14px | 1.2 | 700 | Sans |
-| Figure (stat numeral) | 56px | 56px | 1 | 800 | Figures |
+Each heading row gives the size, then the line height, at four widths. The values follow gonzaga.edu.
 
-Mobile sizes apply below 768px.
+| Element | 1200px and up | 992–1199px | 768–991px | Below 768px | Weight | Font Stack |
+|---------|---------------|------------|-----------|-------------|--------|------------|
+| Hero headline (the page's h1) | 80px, 1.1 | 50px, 1.1 | 30px, 1.1 | 30px, 1.1 | 800 | Serif |
+| Section heading | 46px, 1.1 | 46px, 1.1 | 30px, 1.1 | 24px, 1.1 | 900 | Serif |
+| H2 (in content) | 30px / 36px | 28px / 34px | 24px / 30px | 20px / 26px | 700 | Sans |
+| H3 (in content) | 24px / 32px | 22px / 28px | 20px / 26px | 18px / 24px | 700 | Serif |
+| H4 (in content) | 20px / 26px | 18px / 24px | 18px / 24px | 16px / 20px | 500 | Serif |
+| Department name (header) | 26px, 1.4 | 26px, 1.4 | 25px, 1.4 | 16px, 1.4 | 800 | Sans |
+
+The other styles keep one size at every width:
+
+| Element | Size | Line Height | Weight | Font Stack |
+|---------|------|-------------|--------|------------|
+| Lead text | 21px | 1.4 | 400 | Sans |
+| Body | 18px | 1.6 | 400 | Sans |
+| Nav / breadcrumb | 17px | 1.4 | 700 | Sans |
+| Small | 14px | 1.4 | 400 | Sans |
+| Caption | 13px | 1.4 | 400 | Sans |
+| Button | 16px | 1.2 | 700 | Sans |
+| Large button | 20px | 1.43 | 700 | Sans |
+| Figure (stat numeral) | 56px | 1 | 800 | Figures |
+
+tokens.css rounds the heading line heights to ratios: 1.1 for the hero and section headings, 1.2 for H2, and 1.3 for H3 and H4. tailwind.config.js keeps the pixel values of the table.
 
 ### Headline Casing
 
@@ -227,27 +232,36 @@ All corners use `--gu-border-radius` (**8px**). Badges are pills. Transitions ar
 ```
 Background:      #06274f (GU Blue)
 Text:            #ffffff (White)
-Font size:       14px
+Font size:       16px
 Font weight:     700 (Bold)
-Text transform:  uppercase
-Letter spacing:  0.04em
-Padding:         10px 15px
+Padding:         12px 20px
 Border radius:   8px
 Border:          none
 ```
 
-Hover: GU Blue 70% tint `#506783`.
+Hover: GU Blue 70% tint `#506783`. Button text is not uppercase.
+
+**Large button:**
+
+```
+Background:      #5e8ab4 (Spokane River Blue)
+Text:            #ffffff (White)
+Font size:       20px or larger
+Font weight:     700 (Bold)
+Padding:         12px 20px
+Border radius:   8px
+```
+
+Hover: Trout `#5e788d`. gonzaga.edu uses River Blue for its buttons, but White on River Blue is 3.6:1, which passes only as large text. Use River Blue only when the label is 20px or larger. A smaller button is GU Blue.
 
 **Secondary button:**
 
 ```
 Background:      #f1a12c (Sunflower)
 Text:            #06274f (GU Blue)
-Font size:       14px
+Font size:       16px
 Font weight:     700 (Bold)
-Text transform:  uppercase
-Letter spacing:  0.04em
-Padding:         10px 15px
+Padding:         12px 20px
 Border radius:   8px
 Border:          none
 ```
@@ -260,7 +274,7 @@ Hover: Sunflower 50% tint `#f8d095`, with the GU Blue label. **Don't turn it GU 
 Background:      transparent
 Text:            #06274f (GU Blue)
 Border:          2px solid #06274f
-Padding:         10px 15px
+Padding:         10px 18px
 Border radius:   8px
 ```
 
@@ -279,13 +293,13 @@ Arrow:           16px right arrow, pinned 20px from the right edge, vertically c
 
 Hover: GU Blue 70% tint `#506783`. Use one per card section.
 
-**Focus:** every control shows a 2px Sunflower `#f1a12c` outline, offset 2px. (Exception: the Visit/Apply/Give buttons use a 2px White outline.)
+**Focus:** every control shows a 2px outline, offset 2px. It is GU Blue on a light ground and Sunflower `#f1a12c` on GU Blue. Sunflower on white is 2.1:1, below the 3:1 a focus indicator needs. (Exceptions: the Visit/Apply/Give buttons use a 2px White outline, offset 0. Header nav links use a 3px outline in their text color, offset 6px.)
 
 ### Links
 
 - Color: Trout `#5e788d`, underlined (1px, offset 3px)
 - Hover: GU Blue, 2px underline
-- Visited: Trout
+- Visited: no change. Don't write an `a:visited` rule. It outranks a single class, so it recolors nav links and buttons.
 - On dark backgrounds: White
 
 ### Cards and Content Sections
@@ -298,7 +312,7 @@ Border:          1px solid #c6c8cb (Basalt 30% tint)
 Border radius:   8px
 Body padding:    24px
 Meta line:       14px, bold, GU Blue (a date or degree)
-Title:           Serif H3 (24px, weight 600)
+Title:           Serif H3 (24px, weight 700)
 Description:     14px, Black
 Footer bar:      full width, GU Blue, "Learn more →" or "Read more →",
                  16px bold White, centered, padding 12px 20px
@@ -348,10 +362,11 @@ These choices follow the live gonzaga.edu department pages and are intentional:
 
 - **Centered section headings** in Title Case without end punctuation, where the guide says headlines are flush left.
 - **8px corner radius** on cards, inputs, and buttons.
-- **No supergraphic, eyebrows, or accent bars.** The hero is solid GU Blue with text and buttons only.
+- **No supergraphic or accent bars.** The hero is solid GU Blue with text and buttons only, with no eyebrow.
+- **Few eyebrows.** Don't add an eyebrow where the heading says enough on its own. Keep one the page already has.
 - **White on River Blue** for the 20px bold Visit/Apply/Give buttons, justified by the WCAG large-text rule.
 - **A GU Blue band directly above the GU Blue footer.**
-- **Header nav links** with no underline and a GU Blue 70% hover.
+- **Header nav links** with no underline and a `#195c85` hover and keyboard focus, a dark blue the guide doesn't list.
 
 ---
 
@@ -363,35 +378,35 @@ Only these text colors may sit on each brand color (Brand Guidelines pp. 48–50
 
 | Background | Text colors allowed | Contrast |
 |---|---|---|
-| White | GU Blue, Black, River Blue (large text only) | 14.9:1, 16.3:1, 3.6:1 |
+| White | GU Blue, Black, River Blue (large text only) | 14.9:1, 15.1:1, 3.6:1 |
 | GU Blue | White only | 14.9:1 |
 | GU Blue 30% and 50% tints | GU Blue, Black | GU Blue 7.9:1 and 4.7:1 |
 | GU Blue 70% tint | White | 5.8:1 |
-| Spokane River Blue | White (large text only), Black | White 3.6:1 |
+| Spokane River Blue | White or Black, large text only | White 3.6:1, Black 4.2:1 |
 | River Blue tints | GU Blue, Black | GU Blue 10.6:1 to 6.4:1 |
 | Basalt | White | 9.2:1 |
 | Basalt 30% and 50% tints | GU Blue, Black | GU Blue 8.9:1 and 5.9:1 |
-| Basalt 70% tint | Black | 4.0:1, large text only |
+| Basalt 70% tint | Black | 3.7:1, large text only |
 | Wheat and its tints | GU Blue, Black | GU Blue 9.3:1 on Wheat |
-| Ponderosa Pine | Black | 4.6:1 |
+| Ponderosa Pine | Black | 4.3:1, large text only |
 | Pine tints | GU Blue, Black | GU Blue 6.5:1 on the 70% tint |
 | Sunflower and its tints | GU Blue, Black | GU Blue 7.0:1 on Sunflower |
 | Trout | White | 4.6:1 |
 | Trout tints | GU Blue, Black | GU Blue 5.5:1 on the 70% tint |
 | Salmon | White | 4.8:1 |
 | Salmon tints | GU Blue, Black | GU Blue 5.0:1 on the 70% tint |
-| Lilac | Black | 4.1:1, large text only |
+| Lilac | Black | 3.8:1, large text only |
 | Lilac tints | GU Blue, Black | GU Blue 6.0:1 on the 70% tint |
 
 ### Key Guidelines
 
 - **"Large text"** means 14–18pt bold or 18pt and up at any weight: about 19px bold or 24px regular on screen.
-- **Body copy** is Black `#231f20` on white (16.3:1). Headings and labels are GU Blue (14.9:1).
+- **Body copy** is Black `#262626` on white (15.1:1). Headings and labels are GU Blue (14.9:1).
 - **Spokane River Blue** on white (3.6:1) and White on River Blue (3.6:1) pass only for large text. Use River Blue for large text, backgrounds, and graphics (icons need 3:1). Small labels on a blue ground use GU Blue as the ground instead (see the card footer bar).
 - **Links** in small body copy are underlined Trout (4.6:1 on white), because River Blue is too light at small sizes.
-- Two pairs the guide approves measure below 4.5:1: Black on Basalt 70% and Black on Lilac. Use them only for large text.
+- Four pairs the guide approves measure below 4.5:1: Black on River Blue, Basalt 70%, Ponderosa Pine, and Lilac. Use them only for large text.
 - **Sunflower**, **Salmon**, **Wheat**, **Pine**, **Lilac**, and **Basalt** are never text colors on white or GU Blue.
-- **Focus:** all interactive elements need a visible focus indicator (2px Sunflower outline, offset 2px).
+- **Focus:** all interactive elements need a visible focus indicator: a 2px outline, offset 2px, GU Blue on a light ground and Sunflower on GU Blue.
 - **Motion:** respect `prefers-reduced-motion` by turning off transitions.
 
 ---
@@ -420,7 +435,7 @@ Import or inline `references/tokens.css`. All brand values become available as `
 ```
 
 **Option B — Tailwind CSS:**
-Merge `references/tailwind.config.js` into the project's Tailwind config. All brand values become available as `gu-*` utility classes (e.g., `bg-gu-blue`, `text-gu-river-blue`, `font-gu-serif`).
+Merge `references/tailwind.config.js` into the project's Tailwind config. All brand values become available as `gu-*` utility classes (e.g., `bg-gu-blue`, `text-gu-river-blue`, `font-gu-serif`). For Tailwind v4 projects using CSS-based configuration, translate the values into `@theme` directives.
 
 **Option C — Inline:**
 If the project cannot reference external files, copy the relevant CSS custom property declarations directly into a `<style>` block or the project's main stylesheet.
@@ -438,31 +453,56 @@ body {
   background-color: var(--gu-color-bg-page);
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--gu-font-serif);
-  font-weight: var(--gu-font-weight-bold);
   color: var(--gu-color-text-primary);     /* GU Blue headings */
 }
 
-h4, h5, h6 {
-  font-family: var(--gu-font-sans);
-  font-weight: var(--gu-font-weight-semibold);
-  color: var(--gu-color-text-primary);
+h1 {                                       /* The hero headline */
+  font-weight: var(--gu-font-weight-extrabold);
+  line-height: var(--gu-line-height-tight);
 }
 
-a {
+h2 {                                       /* A content H2 is sans */
+  font-family: var(--gu-font-sans);
+  font-weight: var(--gu-font-weight-bold);
+  line-height: var(--gu-line-height-heading);
+}
+
+h3 {
+  font-weight: var(--gu-font-weight-bold);
+  line-height: var(--gu-line-height-subheading);
+}
+
+h4 {
+  font-weight: var(--gu-font-weight-medium);
+  line-height: var(--gu-line-height-subheading);
+}
+
+/* A section heading opens a full-width band. It is often an h2, so it takes
+   a class and is not the content H2. */
+.gu-section-heading {
+  font-family: var(--gu-font-serif);
+  font-size: var(--gu-font-size-section);
+  font-weight: var(--gu-font-weight-black);
+  line-height: var(--gu-line-height-tight);
+}
+
+/* A link with a class is a component, such as a button or a card, and its
+   own rules style it. */
+a:not([class]) {
   color: var(--gu-color-link);             /* Trout, underlined */
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-a:hover {
+a:not([class]):hover {
   color: var(--gu-color-blue);
+  text-decoration-thickness: 2px;
 }
 
-a:focus-visible,
-button:focus-visible {
-  outline: 2px solid var(--gu-color-sunflower);
+:focus-visible {
+  outline: 2px solid var(--gu-color-focus-ring);  /* GU Blue; Sunflower on GU Blue */
   outline-offset: 2px;
 }
 
@@ -477,17 +517,20 @@ Refer to the Component Patterns section above for the styling of whichever of th
 
 ### Step 5: Responsive Typography
 
-Scale heading sizes down at mobile breakpoints. Use the Typography Scale table as a reference. Example:
+Scale heading sizes down at the three breakpoints. Each heading has a size token for each of the four widths: no suffix, `-desktop`, `-tablet`, and `-mobile`. Example:
 
 ```css
-h1 {
-  font-size: var(--gu-font-size-h1);
+h2 {
+  font-size: var(--gu-font-size-h2);
 }
-
+@media (max-width: 1199px) {
+  h2 { font-size: var(--gu-font-size-h2-desktop); }
+}
+@media (max-width: 991px) {
+  h2 { font-size: var(--gu-font-size-h2-tablet); }
+}
 @media (max-width: 767px) {
-  h1 {
-    font-size: var(--gu-font-size-h1-mobile);
-  }
+  h2 { font-size: var(--gu-font-size-h2-mobile); }
 }
 ```
 
@@ -501,32 +544,16 @@ h1 {
 
 **Hugo:** Place tokens.css in `static/css/` or `assets/css/`. Reference in your base template's `<head>`. Use variables in your theme's stylesheets.
 
-**Tailwind:** Merge the provided config and use `gu-*` prefixed utilities. Example: `<button class="bg-gu-blue text-white font-gu-sans text-gu-button font-bold uppercase rounded-gu px-4 py-2">`.
+**Tailwind:** Merge the provided config and use `gu-*` prefixed utilities. Example: `<button class="bg-gu-blue text-white font-gu-sans text-gu-button font-bold rounded-gu px-5 py-3">`.
 
 ---
 
-## Reference Artifacts
+## Logotype Files
 
-### `references/tokens.css`
-
-A pure CSS custom properties file. Contains all brand colors (with tints), semantic aliases, typography tokens, spacing scale, layout values, shadows, and component tokens. All variables are namespaced with `--gu-` to avoid collisions. No utility classes or element selectors — purely design tokens under `:root`.
-
-### `references/tailwind.config.js`
-
-A Tailwind CSS v3 theme extension (`module.exports` format). All keys namespaced with `gu-` prefix. Includes colors (with tint variants), font families, font sizes with line-height pairings, breakpoints, spacing, border radius, and shadows. Uses `theme.extend` so it merges with existing Tailwind themes without overriding them.
-
-For Tailwind v4 projects using CSS-based configuration, translate the values into `@theme` directives.
-
-### `references/images/`
-
-Official logotype artwork as single-ink SVGs, converted from the Marketing & Communications files:
+`references/images/` holds the official logotype artwork as single-ink SVGs, converted from the Marketing & Communications files:
 
 - **`gonzaga-logotype-white.svg`** — White logotype. Use on GU Blue or River Blue grounds (the header logo panel, the footer, dark heroes).
 - **`gonzaga-logotype-blue.svg`** — Logotype in the artwork's own blue (`#003057`), for white and light grounds.
-- **`gonzaga-logotype-black.svg`** — Logotype in Black (`#231f20`), for white and light grounds.
+- **`gonzaga-logotype-black.svg`** — Logotype in the artwork's own near-black (`#231f20`), for white and light grounds.
 
-Pick the file for the ground; don't recolor them.
-
-### `references/department-site.md`
-
-The department-site header, hero, stats band, Visit/Apply/Give band, and footer, with the page order and how to build them. Read it only when the person asks for sections or a department site (rule 4). Download the originals (EPS, PDF, PNG, JPG), the Spires logo, and school or college lockups from my.gonzaga.edu/branddownloads.
+Pick the file for the ground; don't recolor them. Download the originals (EPS, PDF, PNG, JPG), the Spires logo, and school or college lockups from my.gonzaga.edu/branddownloads.

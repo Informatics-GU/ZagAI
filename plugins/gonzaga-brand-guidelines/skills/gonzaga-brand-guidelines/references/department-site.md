@@ -17,13 +17,15 @@ Department-level headers have two tiers. Department sites don't include a univer
 **Tier 1 — Logo panel + Department name:**
 
 ```
-Height:               95px (desktop), 60px (mobile)
-Background:           White
+Height:               95px (desktop), 80px (768px to 991px), 60px (mobile)
+Background:           White (desktop), GU Blue (below 992px)
 Logo panel:           Spokane River Blue (#5e8ab4) with a curved right edge
                       (padding aligns the logo with the 1170px container)
 Logo:                 official white logotype SVG, about 49px tall (32px mobile)
-Department name:      Spokane River Blue, Sans (proxima-nova), bold, 26px (17px mobile)
-                      Positioned to the right of the logo panel
+Department name:      Spokane River Blue, Sans (proxima-nova), weight 800, line height 1.4
+                      26px, 25px from 768px to 991px, 16px below 768px
+                      Positioned to the right of the logo panel. Below 992px it
+                      moves to its own white row under the logo panel, full width.
 ```
 
 The curved edge is a 13px-wide inline SVG on the panel's right: `M0 0H12V24C12 34 5 50 1 60C0 64 0 72 0 75C0 82 3 88 4 90V95H0Z`, filled River Blue. Use the official logotype artwork; never retype it, and never put it in any other box.
@@ -35,13 +37,17 @@ Height:               53px
 Background:           Wheat 50% tint (#eee5cc)
 Nav font size:        17px (--gu-font-size-breadcrumb)
 Nav font weight:      700 (Bold)
+Nav line height:      1.4, no vertical padding
 Nav text color:       GU Blue (#06274f), no underline
-Nav hover color:      GU Blue 70% tint (#506783), no underline
+Nav hover color:      #195c85 (--gu-color-nav-hover), no underline. 5.7:1 on Wheat 50%.
+                      Keyboard focus (:focus-visible) takes the same color.
+Nav focus ring:       3px solid currentColor, offset 6px
 Current page:         not styled differently
 Container:            centered, max-width 1170px
 ```
 
-Below 768px the nav bar is replaced by a hamburger toggle that opens a vertical list.
+Below 992px the nav bar is replaced by a hamburger toggle that opens a vertical list.
+The toggle is White on the GU Blue row.
 
 ## Hero
 
@@ -49,7 +55,7 @@ Below 768px the nav bar is replaced by a hamburger toggle that opens a vertical 
 Background:      #06274f (GU Blue), flat
 Layout:          centered text and buttons, no image, no graphic
 Padding:         96px vertical (64px mobile)
-Title:           Serif, 55px (36px mobile), weight 700, White
+Title:           the hero headline (Serif, 80px, weight 800, White; see the Typography Scale)
 Lead:            21px, White, max 700px wide
 Buttons:         Sunflower (secondary) and a White ghost button
 ```
@@ -74,10 +80,8 @@ A GU Blue band directly above the footer, with no heading or body text, just thr
 ```
 Band:            GU Blue, 60px top padding (30px mobile)
 Layout:          three columns, 30px gap (one column, 10px gap on mobile)
-Button:          River Blue (#5e8ab4) background, White text,
-                 20px, weight 700, padding 12px 20px, 8px radius, 1px transparent border,
-                 line-height 1.43, centered
-Hover:           Trout (#5e788d)
+Button:          the large button (River Blue, White, 20px, weight 700),
+                 with a 1px transparent border, centered
 Focus:           2px solid White, offset 0
 ```
 

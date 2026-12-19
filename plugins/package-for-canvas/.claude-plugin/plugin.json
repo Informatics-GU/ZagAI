@@ -1,0 +1,12 @@
+{
+  "name": "package-for-canvas",
+  "displayName": "Dashboards in Canvas",
+  "version": "0.1.0",
+  "description": "Packages a static web page or dashboard as a SCORM file that you upload to a Canvas course. Canvas then shows it inside the course, to the members of the course only.",
+  "author": {
+    "name": "Christopher Lopes",
+    "url": "https://zagai-practices.gonzaga-ai.dev/modules/package-for-canvas"
+  },
+  "license": "MIT",
+  "keywords": ["canvas", "scorm", "lms", "dashboard", "web"]
+}

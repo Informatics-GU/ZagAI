@@ -71,10 +71,10 @@
      NEUTRAL / SURFACE COLORS
      =========================== */
   --gu-color-white: #ffffff;
-  --gu-color-black: #231f20;
-  --gu-color-light-gray: #f3f3f3;
-  --gu-color-light-gray-alt: #f5f5f5;
+  --gu-color-black: #262626;
+  --gu-color-light-gray: #f4f4f4;
   --gu-color-warm-beige: #e4e1dc;
+  --gu-color-nav-hover: #195c85;
 
   /* Official logotype artwork blue (logo files only) */
   --gu-color-logo-blue: #003057;
@@ -86,12 +86,10 @@
   /* Text */
   --gu-color-text-primary: var(--gu-color-blue);
   --gu-color-text-secondary: var(--gu-color-black);
-  --gu-color-text-muted: var(--gu-color-black);
   --gu-color-text-on-dark: var(--gu-color-white);
 
   /* Links */
   --gu-color-link: var(--gu-color-trout);
-  --gu-color-link-visited: var(--gu-color-trout);
 
   /* Backgrounds */
   --gu-color-bg-page: var(--gu-color-white);
@@ -109,6 +107,13 @@
   --gu-color-btn-primary-text: var(--gu-color-white);
   --gu-color-btn-secondary-bg: var(--gu-color-sunflower);
   --gu-color-btn-secondary-text: var(--gu-color-blue);
+  /* River Blue only behind a label of 20px or larger */
+  --gu-color-btn-large-bg: var(--gu-color-river-blue);
+  --gu-color-btn-large-hover-bg: var(--gu-color-trout);
+
+  /* Focus. Sunflower on white is 2.1:1, below the 3:1 a focus ring needs.
+     A GU Blue surface sets this to Sunflower. */
+  --gu-color-focus-ring: var(--gu-color-blue);
 
   /* Footer */
   --gu-color-footer-bg: var(--gu-color-blue);
@@ -125,28 +130,43 @@
   /* Deprecated alias for --gu-font-figures. Glodok is for numerals only. */
   --gu-font-display: var(--gu-font-figures);
 
-  /* Font Sizes */
+  /* Font Sizes. The name with no suffix is for 1200px and up. -desktop is
+     992px to 1199px, -tablet is 768px to 991px, and -mobile is below 768px. */
   --gu-font-size-hero: 80px;
-  --gu-font-size-hero-mobile: 50px;
-  --gu-font-size-section: 55px;
-  --gu-font-size-section-mobile: 36px;
-  --gu-font-size-h1: 36px;
-  --gu-font-size-h1-mobile: 30px;
+  --gu-font-size-hero-desktop: 50px;
+  --gu-font-size-hero-tablet: 30px;
+  --gu-font-size-hero-mobile: 30px;
+  --gu-font-size-section: 46px;
+  --gu-font-size-section-desktop: 46px;
+  --gu-font-size-section-tablet: 30px;
+  --gu-font-size-section-mobile: 24px;
   --gu-font-size-h2: 30px;
-  --gu-font-size-h2-mobile: 24px;
+  --gu-font-size-h2-desktop: 28px;
+  --gu-font-size-h2-tablet: 24px;
+  --gu-font-size-h2-mobile: 20px;
   --gu-font-size-h3: 24px;
-  --gu-font-size-h3-mobile: 21px;
-  --gu-font-size-h4: 18px;
+  --gu-font-size-h3-desktop: 22px;
+  --gu-font-size-h3-tablet: 20px;
+  --gu-font-size-h3-mobile: 18px;
+  --gu-font-size-h4: 20px;
+  --gu-font-size-h4-desktop: 18px;
+  --gu-font-size-h4-tablet: 18px;
+  --gu-font-size-h4-mobile: 16px;
+  --gu-font-size-dept: 26px;
+  --gu-font-size-dept-desktop: 26px;
+  --gu-font-size-dept-tablet: 25px;
+  --gu-font-size-dept-mobile: 16px;
   --gu-font-size-body: 18px;
   --gu-font-size-lead: 21px;
   --gu-font-size-small: 14px;
   --gu-font-size-caption: 13px;
   --gu-font-size-breadcrumb: 17px;
 
-  /* Line Heights */
-  --gu-line-height-tight: 1.1;
-  --gu-line-height-heading: 1.2;
-  --gu-line-height-subheading: 1.3;
+  /* Line Heights. gonzaga.edu gives the content headings a line height in
+     pixels at each size. These ratios come within 2px of those values. */
+  --gu-line-height-tight: 1.1; /* the hero and section headings */
+  --gu-line-height-heading: 1.2; /* H2 */
+  --gu-line-height-subheading: 1.3; /* H3 and H4 */
   --gu-line-height-lead: 1.4;
   --gu-line-height-body: 1.6;
 
@@ -158,9 +178,6 @@
   --gu-font-weight-bold: 700;
   --gu-font-weight-extrabold: 800;
   --gu-font-weight-black: 900;
-
-  /* Letter spacing */
-  --gu-tracking-button: 0.04em;
 
   /* ===========================
      SPACING
@@ -196,6 +213,7 @@
 
   /* Header */
   --gu-header-height: 95px;
+  --gu-header-height-tablet: 80px;
   --gu-header-nav-height: 53px;
   --gu-header-height-mobile: 60px;
 
@@ -203,8 +221,9 @@
   --gu-footer-padding-top: 60px;
 
   /* Buttons */
-  --gu-btn-padding: 10px 15px;
-  --gu-btn-font-size: 14px;
+  --gu-btn-padding: 12px 20px;
+  --gu-btn-font-size: 16px;
+  --gu-btn-large-font-size: 20px;
   --gu-btn-font-weight: 700;
   --gu-btn-border-radius: 8px;
 }

@@ -84,10 +84,10 @@ module.exports = {
 
         /* Neutrals */
         "gu-white": "#FFFFFF",
-        "gu-black": "#231F20",
-        "gu-light-gray": "#F3F3F3",
-        "gu-light-gray-alt": "#F5F5F5",
+        "gu-black": "#262626",
+        "gu-light-gray": "#F4F4F4",
         "gu-warm-beige": "#E4E1DC", // unused on the web; kept for completeness
+        "gu-nav-hover": "#195C85",
 
         /* Official logotype artwork blue (logo files only) */
         "gu-logo-blue": "#003057",
@@ -112,21 +112,39 @@ module.exports = {
       },
 
       fontSize: {
+        // No suffix: 1200px and up. -desktop: 992-1199px. -tablet: 768-991px.
+        // -mobile: below 768px.
         "gu-hero": ["80px", { lineHeight: "1.1" }],
-        "gu-hero-mobile": ["50px", { lineHeight: "1.1" }],
-        "gu-section": ["55px", { lineHeight: "1.15" }],
-        "gu-section-mobile": ["36px", { lineHeight: "1.15" }],
-        "gu-h1": ["36px", { lineHeight: "1.2" }],
-        "gu-h2": ["30px", { lineHeight: "1.25" }],
-        "gu-h3": ["24px", { lineHeight: "1.3" }],
-        "gu-h4": ["18px", { lineHeight: "1.4" }],
+        "gu-hero-desktop": ["50px", { lineHeight: "1.1" }],
+        "gu-hero-tablet": ["30px", { lineHeight: "1.1" }],
+        "gu-hero-mobile": ["30px", { lineHeight: "1.1" }],
+        "gu-section": ["46px", { lineHeight: "1.1" }],
+        "gu-section-desktop": ["46px", { lineHeight: "1.1" }],
+        "gu-section-tablet": ["30px", { lineHeight: "1.1" }],
+        "gu-section-mobile": ["24px", { lineHeight: "1.1" }],
+        "gu-h2": ["30px", { lineHeight: "36px" }],
+        "gu-h2-desktop": ["28px", { lineHeight: "34px" }],
+        "gu-h2-tablet": ["24px", { lineHeight: "30px" }],
+        "gu-h2-mobile": ["20px", { lineHeight: "26px" }],
+        "gu-h3": ["24px", { lineHeight: "32px" }],
+        "gu-h3-desktop": ["22px", { lineHeight: "28px" }],
+        "gu-h3-tablet": ["20px", { lineHeight: "26px" }],
+        "gu-h3-mobile": ["18px", { lineHeight: "24px" }],
+        "gu-h4": ["20px", { lineHeight: "26px" }],
+        "gu-h4-desktop": ["18px", { lineHeight: "24px" }],
+        "gu-h4-tablet": ["18px", { lineHeight: "24px" }],
+        "gu-h4-mobile": ["16px", { lineHeight: "20px" }],
         "gu-body": ["18px", { lineHeight: "1.6" }],
         "gu-lead": ["21px", { lineHeight: "1.4" }],
         "gu-small": ["14px", { lineHeight: "1.4" }],
         "gu-caption": ["13px", { lineHeight: "1.4" }],
         "gu-breadcrumb": ["17px", { lineHeight: "1.4" }],
-        "gu-dept": ["26px", { lineHeight: "1.2" }],
-        "gu-button": ["14px", { lineHeight: "1.2" }],
+        "gu-dept": ["26px", { lineHeight: "1.4" }],
+        "gu-dept-desktop": ["26px", { lineHeight: "1.4" }],
+        "gu-dept-tablet": ["25px", { lineHeight: "1.4" }],
+        "gu-dept-mobile": ["16px", { lineHeight: "1.4" }],
+        "gu-button": ["16px", { lineHeight: "1.2" }],
+        "gu-button-large": ["20px", { lineHeight: "1.43" }],
         "gu-figure": ["56px", { lineHeight: "1" }],
       },
 
@@ -153,6 +171,7 @@ module.exports = {
 
       spacing: {
         "gu-header": "95px",
+        "gu-header-tablet": "80px",
         "gu-header-nav": "53px",
         "gu-header-mobile": "60px",
         "gu-footer-top": "60px",

@@ -25,12 +25,13 @@ These help a person look back at a conversation. They do not change how the assi
 
 ## For web development
 
-These help a person style a web page, and check it before it is shared. They have no eval.
+These help a person style a web page, check it before it is shared, and put it in a Canvas course. They have no eval.
 
 | Name | Install name | What it does |
 | --- | --- | --- |
 | Gonzaga University Brand Guidelines | `gonzaga-brand-guidelines` | Applies Gonzaga University's brand colors, typography, and component styles to an existing web page, dashboard, or email template. It restyles what is there and does not change the content. On request, it can also add department-style sections. |
 | Webpage Checkup | `webpage-checkup` | Checks a website or dashboard before you publish or share it: security, data exposure, privacy, and accessibility. It explains each problem in plain words, and offers to fix it. |
+| Dashboards in Canvas | `package-for-canvas` | Packages a static web page or dashboard as a SCORM file that you upload to a Canvas course. Canvas then shows it inside the course, to the members of the course only. |
 
 ## Install
 
